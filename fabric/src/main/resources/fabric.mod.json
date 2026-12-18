@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "navapi",
+  "version": "${version}",
+  "name": "NavAPI",
+  "description": "A platform-neutral API foundation for Minecraft server and mod platforms.",
+  "authors": ["ArnavMC"],
+  "contact": { "homepage": "https://modrinth.com/plugin/navapi" },
+  "environment": "*",
+  "entrypoints": { "main": ["online.navapi.fabric.NavAPIFabric"] },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "*",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

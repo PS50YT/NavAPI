@@ -1,0 +1,13 @@
+plugins {
+    id 'fabric-loom' version '1.9-SNAPSHOT' apply false
+}
+allprojects {
+    group = 'online.navapi'
+    version = '1.3.0'
+}
+subprojects {
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+}
