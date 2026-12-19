@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "crossfabric",
+  "version": "${version}",
+  "name": "Navapi",
+  "description": "Just an api",
+  "authors": [
+    "ArnavMC"
+  ],
+  "contributors": [
+  ],
+  "contact": {
+    "sources": "https://github.com/PS50YT/NavAPI"
+  },
+  "license": "MIT",
+  "icon": "assets/crossfabric/icon.png",
+  "environment": "*",
+  "entrypoints": {
+  },
+  "mixins": [
+  ],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "minecraft": ">=1.19",
+    "java": ">=16"
+  },
+  "suggests": {
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "library"
+      ]
+    }
+  }
+}
